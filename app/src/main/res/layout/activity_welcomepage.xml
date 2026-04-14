@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/welbg"
+    android:orientation="horizontal"
+    android:textAlignment="center"
+    tools:context=".Welcomepage">
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="444dp"
+        android:layout_height="658dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="-84dp"
+        android:layout_marginBottom="-103dp"
+        app:srcCompat="@drawable/aaaaa"
+        tools:layout_editor_absoluteX="126dp"
+        tools:layout_editor_absoluteY="378dp" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="141dp"
+        android:layout_marginEnd="-3dp"
+        android:shadowColor="#312A2A"
+        android:shadowDx="10"
+        android:shadowDy="5"
+        android:shadowRadius="6"
+        android:text="YOU ARE MOST WELCOME"
+        android:textAlignment="center"
+        android:textColor="#FF9800"
+        android:textSize="35dp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="71dp" />
+
+    <Button
+        android:id="@+id/button7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="318dp"
+        android:layout_marginEnd="131dp"
+        android:background="#1C809E"
+        android:shadowColor="#21D7EF"
+        android:shadowDx="25"
+        android:shadowDy="33"
+        android:shadowRadius="20"
+        android:text="CLICK HERE"
+        android:textSize="20dp"
+        app:cornerRadius="55sp" />
+
+    <ImageButton
+        android:id="@+id/imageButton3"
+        android:layout_width="110dp"
+        android:layout_height="90dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="53dp"
+        android:layout_marginEnd="10dp"
+        android:background="#FDFCFC"
+        app:srcCompat="@drawable/baseline_logout_24" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="56dp"
+        android:layout_marginEnd="34dp"
+        android:text="Log out"
+        android:textColor="#0D0C0C"
+        android:textSize="18dp" />
+
+</RelativeLayout>
